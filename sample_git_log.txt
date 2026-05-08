@@ -1,0 +1,6 @@
+Added login authentication
+Fixed payment gateway bug
+Updated dashboard UI
+Added export report feature
+Fixed mobile responsive issue
+Improved performance for API calls
